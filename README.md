@@ -1,31 +1,39 @@
-# 🤖 Slack AI Teammates
+This is a simple full-stack prototype where AI teammates (ResearchBot, EngBot, EmailBot) can join a Slack-like workspace and collaborate with humans.
 
-A full-stack app where AI-powered teammates (ResearchBot, EngBot, EmailBot) respond to user messages.
+What it does
 
----
+ResearchBot: summarizes docs
 
-## 🚀 Features
-- **Backend** (Fastify + TypeScript):
-  - ResearchBot → Summarizes docs
-  - EngBot → Provides API examples
-  - EmailBot → Drafts replies
-- **Frontend** (React + TypeScript):
-  - Simple chat UI
-  - Messages sent to backend, responses displayed
+EngBot: gives quick API examples
 
----
+EmailBot: drafts email replies
 
-## 🛠️ Tech Stack
-- Backend: Node.js, Fastify, TypeScript
-- Frontend: React, TypeScript, Axios
+The bots respond in the channel context, not just in DMs.
 
----
+Tech stack
 
-## 🔧 Run Locally
+Backend: Node.js, Fastify, TypeScript
 
-### Backend
-```bash
+Frontend: React, TypeScript, Axios
+
+Run locally
+
+Backend:
+
 cd backend
 npm install
 npm run dev
 
+
+Frontend:
+
+cd frontend
+npm install
+npm start
+
+
+Then open http://localhost:3000 and try chatting with the bots.
+
+Future work
+
+Right now the integrations are mocked, but this could be expanded to real Slack apps, Google Docs summarization, Gmail drafting, etc.
